@@ -19,8 +19,6 @@
 
 ## About Me
 
-## About Me
-
 - 🚀 Full-Stack Software Developer building scalable, user-focused web applications—from database design to polished, responsive UIs
 - ⚡ Focused on frontend architecture, AI-powered systems, and modern product development
 - 🎓 Computer Science & Engineering graduate from Adama Science and Technology University
