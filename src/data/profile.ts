@@ -151,7 +151,7 @@ export const PROFILE = {
     {
       id: 'stats',
       title: 'GitHub Stats',
-      src: 'https://github-readme-stats.vercel.app/api?username=Kerob-Gebru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true',
+      src: 'https://github-stats-extended.vercel.app/api?username=Kerob-Gebru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true',
       alt: 'GitHub Stats for Kerob-Gebru',
     },
     {
@@ -163,7 +163,7 @@ export const PROFILE = {
     {
       id: 'langs',
       title: 'Top Languages',
-      src: 'https://github-readme-stats.vercel.app/api/top-langs/?username=Kerob-Gebru&layout=compact&langs_count=8&theme=tokyonight&hide_border=true',
+      src: 'https://github-stats-extended.vercel.app/api/top-langs/?username=Kerob-Gebru&layout=compact&langs_count=8&theme=tokyonight&hide_border=true',
       alt: 'Top Languages for Kerob-Gebru',
     },
   ],

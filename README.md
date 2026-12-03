@@ -57,19 +57,19 @@ I am a **Full-Stack Software Engineer** based in **Addis Ababa, Ethiopia**, and 
 
 <div align="center">
   <a href="https://github.com/Kerob-Gebru/coffee-business-manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kerob-Gebru&repo=coffee-business-manager&theme=tokyonight&hide_border=true" alt="coffee-business-manager" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kerob-Gebru&repo=coffee-business-manager&theme=tokyonight&hide_border=true" alt="coffee-business-manager" />
   </a>
   <a href="https://github.com/Kerob-Gebru/kerob-portfolio-3D">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kerob-Gebru&repo=kerob-portfolio-3D&theme=tokyonight&hide_border=true" alt="kerob-portfolio-3D" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kerob-Gebru&repo=kerob-portfolio-3D&theme=tokyonight&hide_border=true" alt="kerob-portfolio-3D" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/Kerob-Gebru/fitness-explorer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kerob-Gebru&repo=fitness-explorer&theme=tokyonight&hide_border=true" alt="fitness-explorer" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kerob-Gebru&repo=fitness-explorer&theme=tokyonight&hide_border=true" alt="fitness-explorer" />
   </a>
   <a href="https://github.com/Kerob-Gebru/Movie-Platform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kerob-Gebru&repo=Movie-Platform&theme=tokyonight&hide_border=true" alt="Movie-Platform" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kerob-Gebru&repo=Movie-Platform&theme=tokyonight&hide_border=true" alt="Movie-Platform" />
   </a>
 </div>
 
@@ -111,8 +111,8 @@ I am a **Full-Stack Software Engineer** based in **Addis Ababa, Ethiopia**, and 
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kerob-Gebru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerob-Gebru&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Kerob-Gebru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kerob-Gebru&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
